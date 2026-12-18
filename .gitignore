@@ -1,0 +1,11 @@
+# Local STL / 3MF build exports
+exported_plates/
+*.stl
+*.3mf
+*.bak
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

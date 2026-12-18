@@ -1,0 +1,28 @@
+PARAMETRIC MOUNTAIN DULCIMER CAPO (v11.8.5 HEAVY-DUTY HEIRLOOM) — M5 BOM & PAD CUT-LIST
+=======================================================================================
+Live 3D Configurator : https://rananna.github.io/dulcimer_capo/
+MakerWorld Model     : https://makerworld.com/en/models/3837485-parametric-mountain-dulcimer-capo
+GitHub Repository    : https://github.com/rananna/dulcimer_capo
+Profile : Applecreek ACD200K | Fit delta: +0.00 mm (trims N:0.00 B:0.00 S:0.00 Sw:0.00)
+Fretboard : 36.0 mm wide x 19.0 mm wood height (+4.0 mm fret/strings)
+Clamping Span: 33.0 mm to 41.0 mm between jaw pads
+Soundboard : 3.5 mm conservative (~3.5 mm clamped; target 3.5 mm; feeler: 3 mm pass, 4-5 mm stop)
+Frame Tuning : depth 18.0 mm | screw leg 22.0 x 18.0 mm | shoe arms 26.75 mm | bridge 16.0 mm (18.1 mm crown) | fixed leg 12.5 mm | bass slope 0.25 mm | toe-in 1.50 deg | barrel 14.8x16.0 mm | $fn=48
+Style & Inlay: arched bridge | motif: hearts | 360-deg insets: ON (Dual-Nozzle) | purfling+diamonds: ON | rear Z=0: ON (monogram_style: script) | barrel: helical ferrules/medallion dial | inlay: multicolor | palette: Walnut & Satin Gold
+
+M5 METRIC HARDWARE BILL OF MATERIALS
+- 1x M5 x 40 mm full-thread external hex bolt (DIN 933 / ISO 4017; min reach 36.95 mm incl. 1.0 mm washer -> 3.05 mm spare)
+- 1x M5 standard hex nut (DIN 934 / ISO 4032, 8 mm flats, 4.0 mm thick — skip Nyloc)
+- 1x M5 flat washer (DIN 125 / ISO 7089, 5.3 x 10.0 x 0.8-1.0 mm — nylon recommended, included in bolt reach)
+- Slim 1/4" inlaid swivel_wrench prints directly on driver_plate / print_plate (or use a 1/4" bit holder / pliers)
+
+EXACT PAD CUT-LIST (1" / 25 mm TAPE CUTTING JIG)
+- [FIX] Fixed-leg cork/rubber (1.5 mm) : 12.9 mm x 17.5 mm
+- [SHOE] Floating-shoe cork/rubber (1.5 mm): 8.6 mm x 21.8 mm
+- [PAD] Top neoprene (1.75 mm) : 39.5 mm x 6.4 mm (crown 1.48 mm mel -> 1.23 mm bass; rear wall 8.15 mm)
+- [2x STACK] Laminating trough (if stacking 1.6-1.8 mm): 39.9 mm x 6.7 mm x 2.5 mm deep
+
+BAMBU STUDIO SLICING SETTINGS (v11.8.5 HEAVY-DUTY HEIRLOOM)
+- Layer Height : 0.20 mm | Wall Loops : 7-8 walls (Arachne) | Infill : 40-60% Gyroid (frame) / 6 walls, 100% Rectilinear (shoe)
+- Supports & Brim : Both OFF | Seam : Aligned | Driver Surface : Concentric on thumb_barrel
+- Multi-Color Layer-1 Fix : Elephant foot compensation = 0 mm + Print accent inlay FIRST + Only 1 wall on top/first layer (PETG-on-PETG)
